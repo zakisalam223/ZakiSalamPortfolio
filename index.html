@@ -10,24 +10,22 @@
   <script type="module" src="./js/main.js"></script>
 
   <style>
-    canvas {
-      position: fixed;
-      top: 0;
-      left: 0;
-    }
+   
   </style>
 
 </head>
 
 <body>
 
-  <div class="navigation">
-    <button class="main-button selected" data-page="home">Home</button>
-    <button class="main-button" data-page="projects">Projects</button>
-  </div>
+  <div id="shader-background"></div>
 
-  <!-- home starts as active -->
-  <main>
+  <main class="content">
+    <div class="navigation">
+      <button class="main-button selected" data-page="home">Home</button>
+      <button class="main-button" data-page="projects">Projects</button>
+    </div>
+
+    <!-- home starts as active -->
     <section id="home" class="page active">
       <h1>Hello, I'm Zaki Salam</h1>
       <p>This is the home section.</p>

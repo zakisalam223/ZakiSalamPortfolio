@@ -21,11 +21,11 @@
 }
 
 
-/* * {
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-} */
+}
 
 html,
 body {
@@ -36,6 +36,7 @@ body {
 }
 
 .content {
+    margin: 0.5rem;
     position: relative;
     z-index: 1;
     width: 100%;
@@ -88,6 +89,7 @@ body {
     background: linear-gradient(to bottom, var(--gradient-color-2), var(--gradient-color-1));
 }
 
+/* shader scene stuff */
 
 #shader-background {
     position: fixed;

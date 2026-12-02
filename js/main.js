@@ -1,8 +1,7 @@
 
 import { initializeScene } from "./scene.js";
 
-initializeScene();
-
+const shaderScene = await initializeScene();
 
 // navigation stuff
 const buttons = document.querySelectorAll(".main-button");
