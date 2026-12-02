@@ -3,11 +3,11 @@
 
 <head>
   <meta charset="UTF-8">
-  <link rel="stylesheet" href="./mainstyle.css">
+  <link rel="stylesheet" href="./css/mainstyle.css">
   <title>zakisalam</title>
 
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-  <script type="module" src="./main.js"></script>
+  <script type="module" src="./js/main.js"></script>
 
   <style>
     canvas {
@@ -20,8 +20,25 @@
 </head>
 
 <body>
-hello
-  
+
+  <div class="navigation">
+    <button class="main-button selected" data-page="home">Home</button>
+    <button class="main-button" data-page="projects">Projects</button>
+  </div>
+
+  <!-- home starts as active -->
+  <main>
+    <section id="home" class="page active">
+      <h1>Hello, I'm Zaki Salam</h1>
+      <p>This is the home section.</p>
+    </section>
+
+    <section id="projects" class="page">
+      <h1>My Projects</h1>
+      <p>Here are my projects.</p>
+    </section>
+
+  </main>
 
 </body>
 
