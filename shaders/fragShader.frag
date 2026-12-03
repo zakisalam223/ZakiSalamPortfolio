@@ -12,8 +12,8 @@ void main() {
     vec2 unwarpedUV = uv;
 
     // warping uv coords
-    uv.x += sin(uv.y * 3.0 + time) * 0.01;
-    uv.y += sin(uv.x * 3.0 + time) * 0.03;
+    uv.x += sin(uv.y * 100.0 + time) * 0.005;
+    uv.y += sin(uv.x * 5.0 + time) * 0.03;
 
     // making a grid and scrolling its position
     vec2 g = floor((uv + time * 0.05) * 20.0);
