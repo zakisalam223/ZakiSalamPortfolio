@@ -34,7 +34,7 @@ export async function initializeScene() {
 
             uniforms: {
                 time: { value: 0 },
-                resolution: { value: new THREE.Vector2(window.innerWidth, window.innerHeight) },
+                resolution: { value: renderer.getDrawingBufferSize(new THREE.Vector2(window.innerWidth, window.innerHeight)) },
                 color1: { value: new THREE.Color(background1) },
                 color2: { value: new THREE.Color(background2) }
             },
@@ -59,7 +59,7 @@ export async function initializeScene() {
 
     function onResize() {
         renderer.setSize(window.innerWidth, window.innerHeight);
-        material.uniforms.resolution.value.set(window.innerWidth, window.innerHeight);
+        material.uniforms.resolution.value.set(renderer.getDrawingBufferSize(window.innerWidth, window.innerHeight));
     }
 
     return {
