@@ -15,6 +15,7 @@
 
     --font-main: Courier, monospace;
     --font-size-large: 2.5rem;
+    --font-size-project-title: 1.5rem;
     --font-size-normal: 1.2rem;
     --font-outline-size: 0.1rem;
 
@@ -42,11 +43,16 @@ body {
     font-size: var(--font-size-normal);
 }
 
-h1,
-h2 {
+
+h1 {
     color: white;
     -webkit-text-stroke: var(--font-outline-size) black;
     font-size: var(--font-size-large);
+}
+h2 {
+    color: white;
+    -webkit-text-stroke: 0.07rem black;
+    font-size: var(--font-size-project-title);
 }
 
 h1,
@@ -150,7 +156,7 @@ p {
 
 .project-container {
     display: flex;
-    flex-direction: column;
+    flex-direction: row;
     align-items: flex-start;
     gap: 0.6rem;
 
@@ -173,6 +179,32 @@ p {
     box-shadow:
         0 3px 6px var(--shadow-color),
         inset 0 2px 3px rgba(255, 255, 255, 1);
+}
+
+.project-container img {
+    width: 20rem;
+
+    height: auto;
+    object-fit: cover;
+
+    border-radius: 0.5rem;
+    flex-shrink: 0;
+
+    border: var(--border-size) solid var(--border-color);
+}
+
+.project-info {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.project-info h2 {
+    margin: 0;
+}
+
+.project-info p {
+    margin: 0;
 }
 
 /* shader scene stuff */
