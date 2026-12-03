@@ -2,8 +2,8 @@
     --background1: #fdfdfd;
     --background2: #f5f5f5;
 
-    --primary-color: #c6dbff;
-    --secondary-color: #000000;
+    --accent-color-1: rgb(166, 219, 255);
+    --accent-color-2: rgb(18, 81, 255);
 
     --text-color: #999999;
 
@@ -13,7 +13,7 @@
     --shadow-color: #264b5c41;
     --border-color: #220f2e;
 
-    --font-main: Courier, monospace;
+    --font-main: American Typewriter;
     --font-size-large: 2.5rem;
     --font-size-project-title: 1.5rem;
     --font-size-normal: 1.2rem;
@@ -45,13 +45,13 @@ body {
 
 
 h1 {
-    color: white;
-    -webkit-text-stroke: var(--font-outline-size) black;
+    color: var(--accent-color-1);
+    -webkit-text-stroke: var(--font-outline-size) var(--accent-color-2);
     font-size: var(--font-size-large);
 }
 h2 {
-    color: white;
-    -webkit-text-stroke: 0.07rem black;
+    color: var(--accent-color-1);
+    -webkit-text-stroke: 0.07rem var(--accent-color-2);
     font-size: var(--font-size-project-title);
 }
 
@@ -141,7 +141,7 @@ p {
 /* project page stuff */
 .project-list {
     display: flex;
-    flex-direction: column;
+    flex-direction: column-reverse;
     align-items: center;
     justify-content: flex-start;
 
