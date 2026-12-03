@@ -12,7 +12,7 @@
     --gradient-color-1: #ffffff;
     --gradient-color-2: #dedede;
     --glow-color: #00b3ff;
-    --shadow-color: #264b5c41;
+    --shadow-color: #4242427e;
     --border-color: #220f2e;
 
     --font-main: American Typewriter;
@@ -172,14 +172,14 @@ p {
     font-size: var(--font-size-normal);
 
 
-    background: linear-gradient(to bottom, var(--gradient-color-1) 20%, var(--gradient-color-2) 100%);
+    background: linear-gradient(to bottom, var(--gradient-color-1) 0%, var(--gradient-color-2) 100%);
 
     border: var(--border-size) solid var(--border-color);
     border-radius: var(--semi-round-radius);
     border-color: var(--border-color);
 
     box-shadow:
-        0 3px 6px var(--shadow-color),
+        0 7px 15px var(--shadow-color),
         inset 0 2px 3px rgba(255, 255, 255, 1);
 }
 
