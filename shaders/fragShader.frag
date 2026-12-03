@@ -1,16 +1,23 @@
-uniform float time;
+uniform float time; 
 uniform vec2 resolution;
+
+uniform vec3 color1;
+uniform vec3 color2;
 
 void main() {
     // normalizing pixel coordinates
     vec2 uv = gl_FragCoord.xy / resolution;
+    uv.x *= resolution.x / resolution.y;
 
-    //test colors based on changing time
-    float r = 0.5 + 0.5 * sin(time);
-    float g = 0.5 + 0.5 * sin(time + 2.0);
-    float b = 0.5 + 0.5 * sin(time + 4.0);
+    // warping uv coords
+    uv.x += sin(uv.y * 3.0 + time) * 0.01;
+    uv.y += sin(uv.x * 3.0 + time) * 0.03;
 
-    vec3 color = vec3(r, g, b);
+    // making a grid and scrolling its position
+    vec2 g = floor((uv + time * 0.05) * 10.0);
+    float t = mod(g.x + g.y, 2.0);
+
+    vec3 color = mix(color1, color2, t);
 
     gl_FragColor = vec4(color, 1.0);
 }

@@ -3,11 +3,17 @@ import * as THREE from 'three';
 export async function initializeScene() {
 
     const base = import.meta.env.BASE_URL;
-    
+
     const [vertShader, fragShader] = await Promise.all([
         fetch(`${base}shaders/vertShader.vert`).then(res => res.text()),
         fetch(`${base}shaders/fragShader.frag`).then(res => res.text())
     ]);
+
+    // getting stuff from css
+    const styles = getComputedStyle(document.documentElement);
+    const background1 = styles.getPropertyValue('--background1').trim();
+    const background2 = styles.getPropertyValue('--background2').trim();
+
 
     let scene, camera, renderer, material;
 
@@ -28,7 +34,9 @@ export async function initializeScene() {
 
             uniforms: {
                 time: { value: 0 },
-                resolution: { value: new THREE.Vector2(window.innerWidth, window.innerHeight) }
+                resolution: { value: new THREE.Vector2(window.innerWidth, window.innerHeight) },
+                color1: { value: new THREE.Color(background1) },
+                color2: { value: new THREE.Color(background2) }
             },
 
             vertexShader: vertShader,
