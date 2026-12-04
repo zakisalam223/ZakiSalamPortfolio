@@ -21,12 +21,13 @@ const projects = [
         title: "Alien Surfing Game",
         image: "./assets/alienSurfing.png",
         description: "Blah blah",
-        details: "hi"
+        details: "sjdhfjsdhjsfhsjdhfsjdfhsjdhfjsdhfjsdhfs fsjdhfjshdfjshdfh",
+        gif: "./assets/alienSurfGif.gif"
     }
 ];
 
 
-function createProjectContainer({ title, image, description, details }) {
+function createProjectContainer({ title, image, description, details, gif = null}) {
     const container = document.createElement("div");
     container.className = "project-container";
 
@@ -44,6 +45,7 @@ function createProjectContainer({ title, image, description, details }) {
                 <div class="project-info">
                     <p>${details}</p>
                 </div>
+                ${gif ? `<img src="${gif}" alt="${title} demo">` : ""}
             </div>
         </div>
 
