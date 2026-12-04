@@ -273,6 +273,10 @@ p {
     padding: 0.8rem 5rem 0.8rem 2.2rem;
     transition: transform 0.5s ease, visibility 0.5s;
 }
+.project-slide img {
+    max-height: 200px;
+    width: auto;
+}
 
 /* starts the back side as below the front side and hidden */
 .slide-back {

@@ -4,6 +4,7 @@ const projects = [
         thumbnail: "./assets/project1.png",
         description: "Blah blah",
         details: "hi",
+        visual: "./assets/figGif.gif"
     },
     {
         title: "WeeModel",
