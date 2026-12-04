@@ -1,40 +1,41 @@
 const projects = [
     {
         title: "A Family of Slush",
-        image: "./assets/project1.png",
+        thumbnail: "./assets/project1.png",
         description: "Blah blah",
-        details: "hi"
+        details: "hi",
     },
     {
         title: "WeeModel",
-        image: "./assets/project2.png",
+        thumbnail: "./assets/weeModelGif.gif",
         description: "Blah blah",
-        details: "hi"
+        details: "hi",
+        visual: "./assets/weeModelSketch.jpg",
     },
     {
         title: "Augmented Korean BBQ",
-        image: "./assets/project3.jpg",
+        thumbnail: "./assets/project3.jpg",
         description: "Blah blah",
         details: "hi"
     },
     {
         title: "Alien Surfing Game",
-        image: "./assets/alienSurfing.png",
+        thumbnail: "./assets/alienSurfing.png",
         description: "Blah blah",
         details: "sjdhfjsdhjsfhsjdhfsjdfhsjdhfjsdhfjsdhfs fsjdhfjshdfjshdfh",
-        gif: "./assets/alienSurfGif.gif"
+        visual: "./assets/alienSurfGif.gif"
     }
 ];
 
 
-function createProjectContainer({ title, image, description, details, gif = null}) {
+function createProjectContainer({ title, thumbnail, description, details, visual = null}) {
     const container = document.createElement("div");
     container.className = "project-container";
 
     container.innerHTML = `
         <div class="project-viewport">
             <div class="project-slide slide-front">
-                <img src="${image}" alt="${title}">
+                <img src="${thumbnail}" alt="${title}">
                 <div class="project-info">
                     <h2>${title}</h2>
                     <p>${description}</p>
@@ -45,7 +46,7 @@ function createProjectContainer({ title, image, description, details, gif = null
                 <div class="project-info">
                     <p>${details}</p>
                 </div>
-                ${gif ? `<img src="${gif}" alt="${title} demo">` : ""}
+                ${visual ? `<img src="${visual}" alt="${title}">` : ""}
             </div>
         </div>
 
