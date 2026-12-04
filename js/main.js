@@ -4,7 +4,6 @@ import { addProjects } from "./projects.js";
 
 
 addProjects();
-const shaderScene = await initializeScene();
 
 // navigation stuff
 const buttons = document.querySelectorAll(".main-button");
@@ -13,6 +12,8 @@ const pages = document.querySelectorAll(".page");
 buttons.forEach(button => {
     button.addEventListener("click", updatePage);
 });
+
+const shaderScene = await initializeScene();
 
 function updatePage(event) {
 
