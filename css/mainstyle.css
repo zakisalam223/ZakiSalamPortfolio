@@ -135,6 +135,7 @@ p {
 
 .main-button:hover {
     border-color: var(--glow-color);
+    color: var(--glow-color);
 }
 
 .main-button:active {
@@ -169,8 +170,6 @@ p {
     width: 80%;
     min-height: 250px;
     flex-shrink: 0;
-
-    padding: 0.8rem 2.2rem;
 
     font-family: var(--font-main);
     font-size: var(--font-size-normal);
@@ -222,9 +221,16 @@ p {
 
     padding: 1rem;
 
-    width: 0.5rem;
+    width: 2rem;
+    height: 2rem;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
 
     border-radius: var(--rounded-radius);
+
+    background: linear-gradient(to bottom, var(--gradient-color-1) 0%, var(--gradient-color-2) 100%);
 
     border: var(--border-size) solid var(--border-color);
     border-radius: var(--rounded-radius);
@@ -237,6 +243,62 @@ p {
 
 .project-button:active {
     background: linear-gradient(to bottom, var(--gradient-color-2), var(--gradient-color-1));
+}
+
+.project-button i {
+    color: var(--border-color);
+    font-size: 1.2rem;
+}
+
+.project-button:hover i {
+    color: var(--border-color);
+    font-size: 1.2rem;
+    color: var(--glow-color);
+}
+
+/* extra project transition stuff when clicking side button to see more details*/
+.project-viewport {
+    display: grid;
+    flex: 1;
+    min-width: 0;
+    overflow: hidden;
+    border-radius: var(--semi-round-radius);
+}
+
+.project-slide {
+    grid-area: 1 / 1;
+    display: flex;
+    align-items: flex-start;
+    gap: 0.6rem;
+    padding: 0.8rem 5rem 0.8rem 2.2rem;
+    transition: transform 0.5s ease, visibility 0.5s;
+}
+
+/* starts the back side as below the front side and hidden */
+.slide-back {
+    transform: translateY(100%);
+    visibility: hidden;
+}
+
+/* moves the front sides up, hiding it */
+.project-container.flipped .slide-front {
+    transform: translateY(-100%);
+    visibility: hidden;
+}
+
+/* moves the back side up, putting it in view */
+.project-container.flipped .slide-back {
+    transform: translateY(0);
+    visibility: visible;
+}
+
+/* flipping button arrow*/
+.project-button i {
+    transition: transform 0.5s ease;
+}
+
+.project-container.flipped .project-button i {
+    transform: rotate(180deg);
 }
 
 /* shader scene stuff */

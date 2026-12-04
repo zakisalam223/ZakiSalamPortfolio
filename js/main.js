@@ -1,6 +1,9 @@
 
 import { initializeScene } from "./scene.js";
+import { addProjects } from "./projects.js";
 
+
+addProjects();
 const shaderScene = await initializeScene();
 
 // navigation stuff
