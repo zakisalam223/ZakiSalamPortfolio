@@ -51,6 +51,7 @@ h1 {
     -webkit-text-stroke: var(--font-outline-size) var(--accent-color-2);
     font-size: var(--font-size-large);
 }
+
 h2 {
     color: var(--accent-color-1);
     -webkit-text-stroke: 0.07rem var(--accent-color-2);
@@ -157,6 +158,9 @@ p {
 }
 
 .project-container {
+
+    position: relative;
+
     display: flex;
     flex-direction: row;
     align-items: flex-start;
@@ -207,6 +211,32 @@ p {
 
 .project-info p {
     margin: 0;
+}
+
+/* for buttons inside project containers */
+.project-button {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    right: 1.5rem;
+
+    padding: 1rem;
+
+    width: 0.5rem;
+
+    border-radius: var(--rounded-radius);
+
+    border: var(--border-size) solid var(--border-color);
+    border-radius: var(--rounded-radius);
+    border-color: var(--border-color);
+}
+
+.project-button:hover {
+    border-color: var(--glow-color);
+}
+
+.project-button:active {
+    background: linear-gradient(to bottom, var(--gradient-color-2), var(--gradient-color-1));
 }
 
 /* shader scene stuff */

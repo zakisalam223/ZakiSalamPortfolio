@@ -21,14 +21,14 @@ void main() {
 
     vec3 color = mix(color1, color2, t);
 
-    // test circle
-    vec2 p = vec2(0.5 * resolution.x / resolution.y, 0.5);
-    float radius = 0.1;
-    float dist = distance(unwarpedUV, p);
-    float shape = 1.0 - step(radius, dist);
+    // // test circle
+    // vec2 p = vec2(0.5 * resolution.x / resolution.y, 0.5);
+    // float radius = 0.1;
+    // float dist = distance(unwarpedUV, p);
+    // float shape = 1.0 - step(radius, dist);
 
-    // overlaying black shape
-    color = mix(color, vec3(0.0), shape);
+    // // overlaying black shape
+    // color = mix(color, vec3(0.0), shape);
 
     gl_FragColor = vec4(color, 1.0);
 }
