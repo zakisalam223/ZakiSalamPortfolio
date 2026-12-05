@@ -25,7 +25,8 @@ const projects = [
         description: "My group and I created a multi-timer system to be used while at a Korean BBQ, making use of intuitive LED colors and blinking speeds for the timer indications on two sides of the grill.",
         details: "I mainly worked on programming the selection logic for picking a grill with the joystick, alongside helping build the table to hide the wiring. While we went through many iterations of designs for this project, we decided on this two-sided grill approach.<br><br>" +
             "What I've learned from this project is the importance of abstracting away unnecessary details for the user to let them experience the results themselves, rather than letting them understand exactly how it was implemented.",
-        visual: `${base}assets/diagramKBBQ.png`
+        visual: `${base}assets/diagramKBBQ.png`,
+        link: "https://www.youtube.com/watch?v=VABHzoFOO8U"
     },
     {
         title: "Alien Surfing Game",
