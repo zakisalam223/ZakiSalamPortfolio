@@ -350,6 +350,15 @@ p {
         inset 0 2px 3px rgba(255, 255, 255, 1);
 }
 
+/* for thumbnail links in projects */
+.thumbnail-link {
+    display: contents;
+}
+
+.thumbnail-link:focus-visible img {
+    outline: 3px solid currentColor;
+}
+
 /* shader scene stuff */
 
 #shader-background {
