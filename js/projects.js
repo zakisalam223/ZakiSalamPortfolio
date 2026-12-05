@@ -27,7 +27,7 @@ const projects = [
         title: "Alien Surfing Game",
         thumbnail: "./assets/alienSurfing.png",
         description: "In this solo project, I developed an endless surfing game, featuring an alien character. The player does tricks for points, gets powerups, and avoids obstacles.",
-        details: "I created this in Unity 6. Some of the design techniques I used in this game have carried over to this portfolio, such as using strong color and texture contrasts to highlight important features.",
+        details: "I created this in Unity 6. Some of the design techniques I used in this game have carried over to my other projects, such as using strong color and texture contrasts to highlight important features.",
         visual: "./assets/alienSurfGif.gif"
     }
 ];
