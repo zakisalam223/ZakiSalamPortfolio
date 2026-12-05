@@ -3,6 +3,13 @@
     "three": "^0.187.0"
   },
   "devDependencies": {
+    "gh-pages": "^6.3.0",
     "vite": "^8.4.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview --base /ZakiSalamPortfolio/",
+    "deploy": "vite build && gh-pages -d dist"
   }
 }

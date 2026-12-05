@@ -59,7 +59,7 @@ export async function initializeScene() {
 
     function onResize() {
         renderer.setSize(window.innerWidth, window.innerHeight);
-        material.uniforms.resolution.value.set(renderer.getDrawingBufferSize(window.innerWidth, window.innerHeight));
+        renderer.getDrawingBufferSize(material.uniforms.resolution.value);
     }
 
     return {
