@@ -110,6 +110,12 @@ p {
     display: block;
 }
 
+.page h1 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
 
 .main-button {
     display: inline-flex;
@@ -145,7 +151,7 @@ p {
 /* project page stuff */
 .project-list {
     display: flex;
-    flex-direction: column-reverse;
+    flex-direction: column;
     align-items: center;
     justify-content: flex-start;
 
@@ -274,6 +280,7 @@ p {
     padding: 0.8rem 5rem 0.8rem 2.2rem;
     transition: transform 0.5s ease, visibility 0.5s;
 }
+
 .project-slide img {
     max-height: 200px;
     width: auto;
@@ -304,6 +311,43 @@ p {
 
 .project-container.flipped .project-button i {
     transform: rotate(180deg);
+}
+
+/* textbox for the homepage */
+.text-box {
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+
+    padding-right: 2.5rem;
+
+    padding-bottom: 2rem;
+
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+    margin-left: auto;
+    margin-right: auto;
+
+    gap: 0.6rem;
+
+    width: 80%;
+    min-height: 200px;
+    flex-shrink: 0;
+
+    font-family: var(--font-main);
+    font-size: var(--font-size-normal);
+
+    background: linear-gradient(to bottom, var(--gradient-color-1) 0%, var(--gradient-color-2) 100%);
+
+    border: var(--border-size) solid var(--border-color);
+    border-radius: var(--semi-round-radius);
+    border-color: var(--border-color);
+
+    box-shadow:
+        0 7px 15px var(--shadow-color),
+        inset 0 2px 3px rgba(255, 255, 255, 1);
 }
 
 /* shader scene stuff */
