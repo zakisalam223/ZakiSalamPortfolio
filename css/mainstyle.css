@@ -15,7 +15,7 @@
     --shadow-color: #4242427e;
     --border-color: #220f2e;
 
-    --font-main: American Typewriter;
+    --font-main: "American Typewriter", "Courier Prime", serif;
     --font-size-large: 2.5rem;
     --font-size-project-title: 1.5rem;
     --font-size-normal: 1.2rem;
